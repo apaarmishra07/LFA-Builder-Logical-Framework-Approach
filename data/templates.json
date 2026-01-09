@@ -1,0 +1,296 @@
+{
+  "templates": [
+    {
+      "id": "fln",
+      "name": "Foundational Literacy & Numeracy (FLN)",
+      "description": "Program focused on building strong foundational reading and math skills in primary grades",
+      "icon": "📚",
+      "data": {
+        "problem": "Many students complete primary school without basic reading and numeracy competencies, leading to poor academic outcomes and reduced future opportunities.",
+        "outcomes": [
+          "Students demonstrate grade-appropriate reading fluency and comprehension",
+          "Students master foundational numeracy concepts and problem-solving skills",
+          "Students develop confidence and positive attitudes towards learning"
+        ],
+        "approach": "Intensive, evidence-based reading and math instruction through structured lesson plans, diagnostic assessments, and targeted interventions. Teacher training on phonics, decoding, and numeracy pedagogy.",
+        "stakeholders": [
+          "Teachers",
+          "Students",
+          "School leadership",
+          "Parents/Guardians",
+          "Cluster Resource Persons",
+          "District Education Officer"
+        ],
+        "practiceChanges": [
+          "Teachers use daily phonics and numeracy lessons with structured materials",
+          "Teachers conduct regular diagnostic assessments to track student progress",
+          "Teachers provide differentiated instruction based on learning levels",
+          "School leaders allocate dedicated time and resources for FLN",
+          "Parents engage in home reading and math activities with children"
+        ],
+        "indicators": [
+          "% of students meeting grade-level reading benchmarks",
+          "% of students demonstrating numeracy proficiency",
+          "Teacher implementation fidelity score (lesson delivery quality)",
+          "Classroom observation checklist completion rate"
+        ]
+      }
+    },
+    {
+      "id": "leadership",
+      "name": "School Leadership & Management",
+      "description": "Program to strengthen instructional leadership and school management practices",
+      "icon": "🎓",
+      "data": {
+        "problem": "Weak school leadership and management practices result in poor coordination, unclear learning goals, and inconsistent classroom practices across the school.",
+        "outcomes": [
+          "School leaders demonstrate effective instructional and organizational leadership",
+          "Teachers implement aligned, evidence-based teaching practices school-wide",
+          "Schools establish systems for monitoring teaching and learning quality"
+        ],
+        "approach": "Leadership coaching, professional development on instructional leadership, establishment of school management systems (timetables, lesson planning protocols, peer observations), and regular school improvement cycles.",
+        "stakeholders": [
+          "School Leaders (Headmaster/Principal)",
+          "Teachers",
+          "Cluster Resource Persons",
+          "Block Education Officer",
+          "District Institute of Education and Training"
+        ],
+        "practiceChanges": [
+          "School leaders conduct regular classroom observations and provide feedback",
+          "School leaders facilitate collaborative planning and review meetings",
+          "Teachers follow standardized lesson plans and assessment protocols",
+          "Schools maintain transparent data systems for tracking student learning",
+          "Block and cluster officials provide regular mentoring and support"
+        ],
+        "indicators": [
+          "School leadership self-assessment score (competency framework)",
+          "Classroom observation quality indicator",
+          "% of lessons planned and delivered as per curriculum standards",
+          "School improvement plan completion and implementation rate"
+        ]
+      }
+    },
+    {
+      "id": "inclusive",
+      "name": "Inclusive Education",
+      "description": "Program ensuring all students, including those with disabilities, are included and supported in mainstream schools",
+      "icon": "♿",
+      "data": {
+        "problem": "Students with disabilities face barriers to school enrollment, attendance, and learning due to infrastructure gaps, teacher capacity limitations, and social stigma.",
+        "outcomes": [
+          "Students with disabilities enroll in and attend mainstream schools regularly",
+          "Students with disabilities access modified curriculum and assistive supports",
+          "Schools create inclusive, disability-friendly environments and attitudes"
+        ],
+        "approach": "Infrastructure improvements (accessible facilities), teacher training on inclusive pedagogy, provision of assistive devices, community awareness campaigns, and establishment of school inclusion committees.",
+        "stakeholders": [
+          "Students (including those with disabilities)",
+          "Teachers",
+          "School leaders",
+          "Parents and community members",
+          "Local authorities",
+          "NGOs/CSOs supporting inclusion"
+        ],
+        "practiceChanges": [
+          "Teachers adapt lessons and assessments for students with different needs",
+          "Schools maintain accessible physical infrastructure and learning materials",
+          "School leaders track enrollment and retention of students with disabilities",
+          "Communities engage in awareness activities to reduce stigma",
+          "Schools coordinate with specialists for support and equipment"
+        ],
+        "indicators": [
+          "Enrollment ratio of students with disabilities",
+          "Average attendance rate of students with disabilities vs. peers",
+          "% of teachers demonstrating competency in adapted instruction",
+          "School accessibility audit score"
+        ]
+      }
+    },
+    {
+      "id": "stem",
+      "name": "STEM Education Program",
+      "description": "Science, Technology, Engineering, and Math skill development for student innovation and problem-solving",
+      "icon": "🔬",
+      "data": {
+        "problem": "Students lack practical problem-solving skills in science and mathematics, limiting their innovation potential and career readiness in STEM fields.",
+        "outcomes": [
+          "Students demonstrate STEM inquiry and experimental skills",
+          "Students apply mathematical and scientific concepts to real-world problems",
+          "Students develop computational and digital literacy skills"
+        ],
+        "approach": "Project-based STEM learning with hands-on activities, coding labs, science experiments, and engineering design challenges. Teacher professional development on inquiry-based pedagogy and technology integration.",
+        "stakeholders": [
+          "Science and Math teachers",
+          "School leadership",
+          "ICT coordinators",
+          "STEM resource centers",
+          "Industry partners",
+          "Parents"
+        ],
+        "practiceChanges": [
+          "Teachers implement project-based learning with real-world applications",
+          "Schools establish STEM labs with equipment and materials",
+          "Teachers integrate coding and digital tools in lessons",
+          "Schools partner with industry for mentoring and internships",
+          "Parents support STEM learning at home and school"
+        ],
+        "indicators": [
+          "% of students achieving proficiency in STEM assessments",
+          "# of STEM projects completed per student per year",
+          "Student interest and enrollment in STEM subjects",
+          "Teacher confidence in STEM instruction (survey)",
+          "% of graduates pursuing STEM careers"
+        ]
+      }
+    },
+    {
+      "id": "ecd",
+      "name": "Early Childhood Development (ECD)",
+      "description": "Foundational care, play-based learning, and holistic development for children aged 3-6 years",
+      "icon": "🧒",
+      "data": {
+        "problem": "Young children in disadvantaged communities lack access to quality early childhood care and development programs, affecting their cognitive, social, and physical development.",
+        "outcomes": [
+          "Children develop strong cognitive and language foundations",
+          "Children demonstrate social-emotional competencies and resilience",
+          "Children achieve age-appropriate physical development milestones"
+        ],
+        "approach": "Play-based, inclusive ECD programs in community centers with trained caregivers, nutritional support, and parental engagement. Focus on holistic development through age-appropriate activities.",
+        "stakeholders": [
+          "ECD caregivers and teachers",
+          "Parents and families",
+          "Community leaders",
+          "Health and nutrition workers",
+          "Local government",
+          "NGO partners"
+        ],
+        "practiceChanges": [
+          "Caregivers implement play-based, inclusive learning activities daily",
+          "Centers provide nutritious meals and health checkups",
+          "Parents actively participate in child development activities",
+          "Communities support and monitor ECD center quality",
+          "Partnerships ensure health, nutrition, and safety standards"
+        ],
+        "indicators": [
+          "% of children meeting developmental milestones by age",
+          "Average height and weight gains (nutrition indicator)",
+          "Caregiver knowledge and practice scores",
+          "Parent engagement and satisfaction levels",
+          "School readiness score of children transitioning to primary"
+        ]
+      }
+    },
+    {
+      "id": "vocational",
+      "name": "Vocational Skills Training",
+      "description": "Skills-based training for youth employment in trades, agriculture, and services sectors",
+      "icon": "🔧",
+      "data": {
+        "problem": "Youth lack market-relevant vocational skills, leading to unemployment and underemployment despite secondary education completion.",
+        "outcomes": [
+          "Youth demonstrate competency in market-relevant vocational skills",
+          "Youth secure employment or establish income-generating activities",
+          "Youth develop entrepreneurship and life skills"
+        ],
+        "approach": "Demand-driven vocational training aligned with local labor market needs. Industry-engaged curriculum with hands-on practice, apprenticeships, and business skills development.",
+        "stakeholders": [
+          "Youth trainees",
+          "Vocational trainers",
+          "Industry employers",
+          "Government labor departments",
+          "Microfinance providers",
+          "Youth parents/guardians"
+        ],
+        "practiceChanges": [
+          "Trainers deliver market-aligned, hands-on vocational curriculum",
+          "Industries partner for apprenticeships and job placement",
+          "Youth complete business plan and entrepreneurship training",
+          "Government recognizes and certifies skills competencies",
+          "Finance institutions support youth business startups"
+        ],
+        "indicators": [
+          "% of trainees completing certification",
+          "% of youth employed or self-employed within 3 months",
+          "Average income of employed vs. self-employed youth",
+          "Employer satisfaction with trainee competencies",
+          "Business survival rate of youth enterprises at 1 and 2 years"
+        ]
+      }
+    },
+    {
+      "id": "gender",
+      "name": "Gender Equality in Education",
+      "description": "Program promoting girls' education, safety, and leadership in schools",
+      "icon": "👩",
+      "data": {
+        "problem": "Girls face barriers to education including safety concerns, cultural norms, and lack of role models, resulting in lower enrollment, retention, and learning outcomes.",
+        "outcomes": [
+          "Girls enroll and remain in school at equitable rates with boys",
+          "Girls report feeling safe and included in school",
+          "Girls demonstrate academic achievement equal to boys"
+        ],
+        "approach": "Multi-level intervention including safe school infrastructure, gender-sensitive teaching, girls' clubs, mentor programs, and community engagement to shift social norms around girls' education.",
+        "stakeholders": [
+          "Girls and boys",
+          "Teachers (male and female)",
+          "School leaders",
+          "Parents and families",
+          "Community leaders",
+          "District education officials"
+        ],
+        "practiceChanges": [
+          "Schools implement safety audits and improve sanitation facilities",
+          "Teachers adopt gender-responsive teaching practices",
+          "Schools establish girls' clubs and mentoring programs",
+          "Communities engage in dialogue to shift gender norms",
+          "Schools monitor and address gender-based violence"
+        ],
+        "indicators": [
+          "Girls' enrollment and retention rates vs. boys",
+          "Gender parity index in student achievement",
+          "Girls' perception of school safety (survey)",
+          "% of girls aspiring to secondary and tertiary education",
+          "Gender-based violence incident reporting and resolution rate"
+        ]
+      }
+    },
+    {
+      "id": "adult",
+      "name": "Adult Literacy & Skills",
+      "description": "Basic literacy, numeracy, and livelihood skills for adults to improve employment and quality of life",
+      "icon": "📖",
+      "data": {
+        "problem": "Adult lack of literacy and basic skills limits employment opportunities, health literacy, and civic participation, perpetuating poverty cycles.",
+        "outcomes": [
+          "Adults achieve functional literacy in reading, writing, and numeracy",
+          "Adults acquire livelihood and vocational skills",
+          "Adults demonstrate improved health and financial literacy"
+        ],
+        "approach": "Flexible, relevant adult literacy programs integrated with livelihood skills, health education, and financial literacy. Community-based delivery with trained facilitators using locally relevant contexts.",
+        "stakeholders": [
+          "Adult learners",
+          "Literacy facilitators",
+          "Community centers and NGOs",
+          "Local employers",
+          "Health and financial service providers",
+          "Family members"
+        ],
+        "practiceChanges": [
+          "Facilitators deliver contextualized, participatory literacy lessons",
+          "Programs integrate livelihood and health skills in curriculum",
+          "Communities establish learning centers accessible to adults",
+          "Employers recognize and value adult learning achievements",
+          "Families support adult learner participation"
+        ],
+        "indicators": [
+          "% of adults achieving functional literacy level",
+          "Adult literacy level pre and post assessment",
+          "% of adults acquiring new skills for employment",
+          "Participant satisfaction and retention in programs",
+          "Income change among employed adult learners"
+        ]
+      }
+    }
+  ]
+}

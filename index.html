@@ -1,0 +1,215 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>LFA Builder - Logical Framework Designer</title>
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body>
+    <div class="app">
+      <header>
+        <h1>🎯 LFA Builder</h1>
+        <div class="muted">Design your Logical Framework Approach • Powered by Shikshagraha</div>
+      </header>
+
+      <div class="container">
+        <main class="left">
+          <div class="progress" aria-hidden>
+            <i id="progressBar"></i>
+          </div>
+
+          <div class="steps">
+            <!-- Step 1: Problem Statement -->
+            <section class="step" id="step-1">
+              <div class="step-title">1 — Problem Statement</div>
+              <label for="problem">What is the core problem or challenge?</label>
+              <textarea id="problem" rows="4" placeholder="Describe the specific educational challenge you want to address..."></textarea>
+              <div id="suggestion-1" class="suggestionsContainer"></div>
+            </section>
+
+            <!-- Step 2: Student Outcomes -->
+            <section class="step" id="step-2">
+              <div class="step-title">2 — Student-Level Outcomes</div>
+              <label>What change do you want to see for students?</label>
+              <ul id="outcomes" class="list"></ul>
+              <div class="add-row">
+                <input id="outcomeInput" type="text" placeholder="Add outcome (e.g., 'Students demonstrate grade-level reading skills')" />
+                <button id="addOutcome">Add</button>
+              </div>
+              <div id="suggestion-2" class="suggestionsContainer"></div>
+            </section>
+
+            <!-- Step 3: Intervention Approach -->
+            <section class="step" id="step-3">
+              <div class="step-title">3 — Intervention Approach</div>
+              <label for="approach">How will you create this change?</label>
+              <textarea id="approach" rows="4" placeholder="Describe the methodology, program model, or strategy..."></textarea>
+              <div id="suggestion-3" class="suggestionsContainer"></div>
+            </section>
+
+            <!-- Step 4: Stakeholders -->
+            <section class="step" id="step-4">
+              <div class="step-title">4 — Stakeholder Mapping</div>
+              <label>Who are the key stakeholders involved?</label>
+              <p class="muted" style="font-size:12px">Select all that apply. Include stakeholders at school, cluster, block, and district levels.</p>
+              <div id="stakeholdersWrap" class="muted">Loading stakeholders...</div>
+              <div id="suggestion-4" class="suggestionsContainer"></div>
+            </section>
+
+            <!-- Step 5: Practice Changes -->
+            <section class="step" id="step-5">
+              <div class="step-title">5 — Practice Changes</div>
+              <label>What specific practices should change?</label>
+              <p class="muted" style="font-size:12px">Describe behaviors or practices that stakeholders should start doing differently.</p>
+              <ul id="practices" class="list"></ul>
+              <div class="add-row">
+                <input id="practiceInput" type="text" placeholder="Add practice change (e.g., 'Teachers conduct daily phonics lessons')" />
+                <button id="addPractice">Add</button>
+              </div>
+              <div id="suggestion-5" class="suggestionsContainer"></div>
+            </section>
+
+            <!-- Step 6: Indicators -->
+            <section class="step" id="step-6">
+              <div class="step-title">6 — Outcome Indicators</div>
+              <label>How will you measure progress?</label>
+              <div id="indWrap" class="muted">Loading indicators...</div>
+              <ul id="selectedIndicators" class="list" style="margin-top:8px"></ul>
+              <div class="add-row">
+                <input id="indicatorInput" type="text" placeholder="Add custom indicator" />
+                <button id="addIndicator">Add</button>
+              </div>
+              <div id="suggestion-6" class="suggestionsContainer"></div>
+            </section>
+          </div>
+
+          <!-- Controls -->
+          <div class="controls">
+            <div class="muted">Step <span id="currentStep">1</span> / 6 | Progress: <span id="progressText">0%</span></div>
+            <div style="display:flex;gap:8px">
+              <button class="secondary" id="resetBtn">Reset</button>
+              <button class="secondary" id="testDataBtn" title="Load sample data for testing">📊 Test Data</button>
+              <button class="secondary" id="backBtn" disabled>Back</button>
+              <button id="nextBtn">Next</button>
+            </div>
+          </div>
+        </main>
+
+        <!-- Right Panel: Preview & Tools -->
+        <aside class="right">
+          <!-- Gamification & Progress -->
+          <div style="margin-bottom:16px">
+            <h3 style="margin:0 0 12px;font-size:14px;font-weight:700;color:#a5f3fc">🏆 Progress</h3>
+            <div id="motivationText" class="muted" style="font-size:13px;margin-bottom:8px">Begin your LFA journey!</div>
+            <div id="badgesContainer"></div>
+          </div>
+
+          <!-- Tabs -->
+          <div class="tabs" style="margin:16px 0 0">
+            <button class="tab-btn active" onclick="switchTab('preview')">Framework</button>
+            <button class="tab-btn" onclick="switchTab('visualization')">Flow Diagram</button>
+            <button class="tab-btn" onclick="switchTab('mapping')">Mapping</button>
+            <button class="tab-btn" onclick="switchTab('tools')">Tools</button>
+          </div>
+
+          <!-- Tab 1: Live Preview -->
+          <div id="preview-tab" class="tab-content active">
+            <div class="lfa" id="preview">
+              <div class="lfa-section"><strong>Problem</strong><div id="p_problem" class="muted">—</div></div>
+              <div class="lfa-section"><strong>Student Outcomes</strong><div id="p_outcomes" class="muted">—</div></div>
+              <div class="lfa-section"><strong>Intervention</strong><div id="p_approach" class="muted">—</div></div>
+              <div class="lfa-section"><strong>Stakeholders</strong><div id="p_stakeholders" class="stake-list muted">—</div></div>
+              <div class="lfa-section"><strong>Practice Changes</strong><div id="p_practices" class="muted">—</div></div>
+              <div class="lfa-section"><strong>Indicators</strong><div id="p_indicators" class="muted">—</div></div>
+            </div>
+          </div>
+
+          <!-- Tab 2: Theory of Change Visualization -->
+          <div id="visualization-tab" class="tab-content">
+            <div class="viz-container" id="vizContainer"></div>
+          </div>
+
+          <!-- Tab 3: Tools -->
+          <div id="tools-tab" class="tab-content">
+            <div style="display:flex;flex-direction:column;gap:8px">
+              <button id="templateBtn" style="text-align:left">📚 Use Template</button>
+              <button id="vizBtn" style="text-align:left">📊 View Diagram</button>
+              <button id="validateBtn" style="text-align:left">✓ Validate Logic</button>
+              <div style="border-top:1px solid rgba(100,116,139,0.15);margin-top:8px;padding-top:8px">
+                <p style="font-size:12px;font-weight:600;color:#cbd5e1;margin:0 0 8px">Import Framework</p>
+                <input type="file" id="importJson" accept=".json" style="display:none">
+                <button id="importBtn" class="secondary" style="width:100%;text-align:left">📥 Import JSON</button>
+              </div>
+              <div style="border-top:1px solid rgba(100,116,139,0.15);margin-top:8px;padding-top:8px">
+                <p style="font-size:12px;font-weight:600;color:#cbd5e1;margin:0 0 8px">Export Framework</p>
+                <button id="exportHtml" class="secondary" style="width:100%;text-align:left">📄 Export HTML</button>
+                <button id="exportJson" class="secondary" style="width:100%;text-align:left;margin-top:6px">📦 Export JSON</button>
+                <button id="exportCsv" class="secondary" style="width:100%;text-align:left;margin-top:6px">📋 Export CSV</button>
+              </div>
+            </div>
+          </div>
+
+          <div style="margin-top:auto;padding-top:16px;border-top:1px solid rgba(100,116,139,0.15)">
+            <div class="muted" style="font-size:12px">✨ Auto-saved to browser</div>
+            <button id="finishBtn" style="width:100%;margin-top:8px">✓ Mark Complete</button>
+          </div>
+        </aside>
+      </div>
+    </div>
+
+    <!-- Template Modal -->
+    <div class="modal" id="templateModal">
+      <div class="modal-content">
+        <button class="modal-close">×</button>
+        <h2 style="margin-top:0">📚 LFA Templates</h2>
+        <p class="muted">Choose a template to get started, then customize for your context.</p>
+        <div id="templateContent"></div>
+      </div>
+    </div>
+
+    <!-- Visualization Modal -->
+    <div class="modal" id="vizModal">
+      <div class="modal-content">
+        <button class="modal-close">×</button>
+        <h2 style="margin-top:0">📊 Theory of Change Flow</h2>
+        <div class="viz-container" style="height:300px;margin:16px 0" id="vizContainer2"></div>
+        <p class="muted">This diagram shows how your problem statement connects to student outcomes, intervention, stakeholders, practice changes, and indicators.</p>
+      </div>
+    </div>
+
+    <!-- Scripts -->
+    <script src="js/validation.js"></script>
+    <script src="js/gamification.js"></script>
+    <script src="js/visualization.js"></script>
+    <script src="js/templates.js"></script>
+    <script src="js/ai.js"></script>
+    <script src="js/export.js"></script>
+    <script src="js/app.js"></script>
+
+    <script>
+      // Tab switching
+      function switchTab(tab) {
+        // Hide all tabs
+        document.querySelectorAll('.tab-content').forEach(t => t.classList.remove('active'))
+        document.querySelectorAll('.tab-btn').forEach(b => b.classList.remove('active'))
+        
+        // Show selected tab
+        const tabElement = document.getElementById(tab + '-tab')
+        if (tabElement) {
+          tabElement.classList.add('active')
+        }
+        
+        // Mark button as active
+        event.target.classList.add('active')
+        
+        // Render visualization if needed
+        if (tab === 'visualization') {
+          setTimeout(() => {
+            Visualization.renderVisualization('vizContainer', state)
+          }, 100)
+        }
+      }
+    </script>
+  </body>
+</html>
